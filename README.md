@@ -204,6 +204,7 @@ Contributions to this list are welcome. Before submitting your suggestions, plea
 - [Lovable](https://lovable.dev) - Conversational full-stack app generation, turning ideas into deployable code.
 - [aider](https://aider.chat/) - AI pair programming in your terminal, supporting multiple LLM providers. [#opensource](https://github.com/paul-gauthier/aider)
 - [Kilo](https://kilo.ai/) - Open-source AI coding assistant for VS Code, JetBrains, and the CLI. [#opensource](https://github.com/Kilo-Org/kilocode)
+- [Founden](https://founden.ai) - Engine for autonomous software companies: builds and hosts the marketing site, customer app with auth, Stripe billing, custom domain email, and back office in one codebase, with a scheduled improvement loop and keyless remote MCP server.
 
 ### Developer tools
 
